@@ -779,3 +779,8 @@ footer {
 body {
     padding-bottom: 80px;
 }
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
