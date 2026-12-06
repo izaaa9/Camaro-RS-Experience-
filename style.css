@@ -1,0 +1,767 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Monsterrat', sans-serif; 
+    background-color: #000000;
+    color: #ffffff;
+}
+
+header {
+    width: 100;
+    background-color: #080808;
+    border-bottom: 1px solid #292929;
+}
+
+.navibar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 25px 7%;
+}
+
+.logo {
+    color: #ffffff; 
+    font-size: 25px; 
+    font-weight: 800; 
+    text-decoration: none; 
+    letter-spacing: 2px; 
+}
+
+.logo span {
+    color: #d71920;
+}
+
+.nav-links {
+    display: flex; 
+    list-style: none; 
+    gap: 30px; 
+}
+
+.nav-links a:hover {
+    color: d71920;
+}
+
+.hero {
+    min-height: 85vh;
+    background-image: url("./camaro-hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 650px; 
+}
+
+.eyebrow {
+    color: #d71920; 
+    font-size: 13px; 
+    font-weight: 700; 
+    letter-spacing: 4px; 
+    margin-bottom: 25px; 
+}
+
+.hero h1 {
+    font-size: clamp(48px 8vw, 90px);
+    font-weight: 800; 
+    line-height: 1.05; 
+    letter-spacing: -3px; 
+    margin-bottom: 25px; 
+}
+
+.hero-desciption {
+    color: #cccccc; 
+    font-size: 15px; 
+    line-height: 1.8; 
+    max-width: 500px; 
+    margin-bottom: 35px; 
+}
+
+.hero-buttons {
+    display: flex; 
+    gap: 15px; 
+    flex-wrap: wrap; 
+}
+
+.btn { 
+    display: inline-block; 
+    padding: 16px 24px; 
+    font-size: 11px; 
+    font-weight: 700; 
+    letter-spacing: 1px; 
+    text-decoration: none; 
+    transition: 0.3s ease; 
+}
+
+.btn-primary {
+    background-color: #d71920;
+    color: #ffffff; 
+    border: 1px solid #d71920;
+}
+
+.btn-primary:hover {
+    background-color: #ffffff; 
+    color: #080808; 
+}
+footer {
+    background-color: #080808; 
+    border-top: 1px solid #292929; 
+    text-align: center; 
+    padding: 25px; 
+    color: #888888; 
+    font-size: 11px; 
+    letter-spacing: 2px; 
+}
+
+@media  (max-width: 768px) {
+    .navbar {
+        flex-direction: column; 
+        gap: 20px; 
+    }
+
+    .nav-links {
+        flex-wrap: wrap; 
+        justify-content: center; 
+        gap: 15px; 
+    }
+    .hero {
+        min-height: 75h; 
+        padding: 60px 7%; 
+    }
+    .hero h1 { 
+        letter-spacing: -2px;
+    }
+    .hero-button {
+        flex-direction: column; 
+        align-items: flex-start; 
+    }
+}
+
+.performance-hero {
+min-height: 65vh;
+display: flex;
+align-items: center;
+padding: 80px 10%;
+background: linear-gradient(
+    rgba(0, 0, 0, 0.65),
+    rgba(0, 0, 0, 0.85)
+    ), url("images/camaro.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.performance-content {
+    max-width: 700px;
+}
+
+.section-label {
+    color: #d71920;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.performance-content h1 {
+    font-size: 52px;
+    margin: 15px 0;
+    color: white;
+}
+
+.performance-content h1 span,
+.specifications h2 span,
+.performance-features h2 span {
+    color: #d71920;
+}
+
+.performance-content p {
+    color: #cccccc;
+    line-height: 1.8;
+}
+
+.specifications {
+padding: 80px 10%;
+text-align: center;
+background: #111111;
+}
+
+.specifications h2,
+.performance-features h2 {
+font-size: 32px;
+color: white;
+margin-bottom: 15px;
+}
+
+.section-description {
+color: #aaaaaa;
+margin-bottom: 40px;
+}
+
+.spec-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+}
+
+.spec-card {
+background: #1c1c1c;
+padding: 35px 20px;
+border-bottom: 3px solid #d71920;
+transition: transform 0.3s ease;
+}
+
+.spec-card:hover {
+transform: translateY(-8px);
+}
+
+.spec-card h3 {
+color: #aaaaaa;
+font-size: 14px;
+letter-spacing: 2px;
+}
+
+.spec-card p {
+color: white;
+font-size: 25px;
+font-weight: bold;
+margin: 15px 0;
+}
+
+.spec-card span {
+    color: #888888;
+    font-size: 13px;
+}
+
+.performance-features {
+padding: 80px 10%;
+background: #080808;
+text-align: center;
+}
+
+.feature-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+margin-top: 40px;
+}
+
+.feature-card {
+background: #171717;
+padding: 35px 25px;
+border: 1px solid #333333;
+transition: border-color 0.3s ease;
+}
+
+.feature-card:hover {
+border-color: #d71920;
+}
+
+.feature-card h3 {
+color: white;
+margin-bottom: 15px;
+}
+
+.feature-card p {
+color: #aaaaaa;
+line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+
+.performance-content h1 {
+font-size: 36px;
+}
+
+.spec-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+
+.feature-grid {
+grid-template-columns: 1fr;
+}
+
+}
+
+.dashboard-hero {
+padding: 80px 10%;
+text-align: center;
+background: #0a0a0a;
+}
+
+.dashboard-hero h1 {
+font-size: 48px;
+color: white;
+margin: 15px 0;
+}
+
+.dashboard-hero h1 span {
+color: #d71920;
+}
+
+.dashboard-hero > p:last-child {
+color: #aaaaaa;
+}
+
+.dashboard-section {
+background: #111111;
+padding: 70px 10%;
+text-align: center;
+}
+
+.dashboard-panel {
+max-width: 1000px;
+margin: auto;
+padding: 45px 30px;
+background: linear-gradient(145deg, #202020, #090909);
+border: 1px solid #383838;
+border-radius: 12px;
+box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+.dashboard-panel h2 {
+color: white;
+font-size: 32px;
+letter-spacing: 4px;
+}
+
+.dashboard-panel h2 span {
+color: #d71920;
+}
+
+.dashboard-subtitle {
+color: #888888;
+letter-spacing: 3px;
+font-size: 12px;
+margin-top: 8px;
+}
+
+.gauge-container {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+margin: 50px 0;
+}
+
+.gauge {
+background: #101010;
+padding: 30px 15px;
+border: 1px solid #333333;
+border-radius: 10px;
+}
+
+.gauge h3 {
+color: #aaaaaa;
+letter-spacing: 2px;
+font-size: 14px;
+}
+
+.gauge p {
+color: #d71920;
+font-size: 48px;
+font-weight: bold;
+margin: 15px 0 5px;
+}
+
+.gauge span {
+color: #888888;
+font-size: 12px;
+}
+
+.driving-modes {
+    margin-top: 35px;
+}
+
+.driving-modes h3 {
+color: white;
+margin-bottom: 20px;
+}
+
+.mode-buttons {
+display: flex;
+justify-content: center;
+gap: 15px;
+flex-wrap: wrap;
+}
+
+.mode-buttons button,
+.dashboard-controls button {
+background: #d71920;
+color: white;
+border: none;
+padding: 13px 25px;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s ease;
+}
+
+.mode-buttons button:hover,
+.dashboard-controls button:hover {
+background: white;
+color: #d71920;
+transform: translateY(-3px);
+}
+
+.driving-modes > p {
+color: #aaaaaa;
+margin-top: 25px;
+}
+
+.driving-modes > p span {
+color: #d71920;
+font-weight: bold;
+}
+
+.dashboard-controls {
+display: flex;
+justify-content: center;
+gap: 15px;
+margin-top: 35px;
+flex-wrap: wrap;
+}
+
+
+@media (max-width: 768px) {
+
+.dashboard-hero h1 {
+font-size: 34px;
+}
+
+.gauge-container {
+grid-template-columns: 1fr;
+}
+
+.dashboard-panel {
+padding: 30px 15px;
+}
+
+}
+
+
+.gallery-header {
+    text-align: center;
+    padding: 100px 20px 50px;
+}
+
+.gallery-header .section-label {
+    color: #e63946;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.gallery-header h1 {
+    font-size: 42px;
+    color: #ffffff;
+    margin: 15px 0;
+    letter-spacing: 2px;
+}
+
+.gallery-header h1 span {
+    color: #e63946;
+}
+
+.gallery-header p {
+    color: #bdbdbd;
+    font-size: 16px;
+}
+
+
+.gallery-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 30px 80px;
+}
+
+
+.gallery-feature {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.gallery-feature img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.gallery-feature:hover img {
+    transform: scale(1.04);
+}
+
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px;
+    color: white;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.9)
+    );
+}
+
+.gallery-caption h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.gallery-caption h3 {
+    font-size: 20px;
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+}
+
+
+@media (max-width: 768px) {
+
+    .gallery-header {
+        padding: 70px 15px 35px;
+    }
+
+    .gallery-header h1 {
+        font-size: 30px;
+    }
+
+    .gallery-section {
+        padding: 15px 20px 50px;
+    }
+
+    .gallery-feature {
+        height: 300px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 250px;
+    }
+}
+
+.contact-header {
+    text-align: center;
+    padding: 70px 20px 35px;
+}
+
+.contact-tag {
+    color: #e63946;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.contact-header h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 800;
+    color: white;
+    margin: 15px 0;
+}
+
+.contact-header p {
+    color: #aaa;
+    font-size: 17px;
+}
+
+.contact-section {
+    max-width: 800px;
+    padding: 20px 20px 100px;
+    margin: auto;
+}
+
+.contact-card {
+    background: #141414;
+    border: 1px solid #333;
+    border-radius: 18px;
+    padding: 35px;
+    color: white;
+}
+
+.contact-card h2 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.contact-card p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.contact-card .form-label {
+    color: #ddd;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-card .form-control,
+.contact-card .form-select {
+    background-color: #202020;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 8px;
+    padding: 12px;
+    color-scheme: dark;
+}
+
+.contact-card .form-control:focus,
+.contact-card .form-select:focus {
+    background-color: #252525;
+    color: white;
+    border-color: #e63946;
+    box-shadow: 0 0 10px rgba(230, 57, 70, 0.2);
+}
+
+.contact-button {
+    width: 100%;
+    padding: 15px;
+    background: #e63946;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+transition: 0.3s ease;
+}
+
+.contact-button:hover {
+    background: #b71c2b;
+    transform: translateY(-2px);
+}
+
+#formMessage {
+    text-align: center;
+    color: #4ade80;
+    margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .contact-card {
+    padding: 22px;
+}
+
+.contact-header {
+    padding-top: 40px;
+}
+}
+
+.navbar .nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.navbar .nav-links a:hover {
+    color: #00d9ff;
+    background: rgba(230, 57, 70, 0.1);
+}
+
+.navbar .nav-links a.active {
+    color: #00d9ff;
+    border-bottom: 2px solid #00d9ff;
+}
+
+.hero a[href="gallery.html"] {
+    display: inline-block;
+    background: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    padding: 18px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+.hero a[href="gallery.html"]:hover {
+    background: #ffffff;
+    color: #000000;
+}
+
+ .hero .experience-label {
+    color: #ffffff !important;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    background: rgba(0, 0, 0, 0.65);
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 4px;
+}
+
+
+.site-title {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    background: black;
+}
+
+header .navbar {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+.hero {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.75),
+        transparent 75%
+    );
+    z-index: -1;
+}
+
+.hero-content {
+    padding: 50px 40px;
+    max-width: 650px;
+}

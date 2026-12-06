@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camaro RS | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   
+    <nav class="navbar">
+        <div class="logo">CAMARO <span>RS</span></div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="performance.html">Performance</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="dashboard-hero">
+        <p class="section-label">DRIVER EXPERIENCE</p>
+        <h1>TAKE <span>CONTROL.</span></h1>
+        <p>Explore the Camaro RS digital driving experience.</p>
+    </section>
+
+    <section class="dashboard-section">
+
+        <div class="dashboard-panel">
+
+            <h2>CAMARO <span>RS</span></h2>
+            <p class="dashboard-subtitle">DIGITAL INSTRUMENT DISPLAY</p>
+
+            <div class="gauge-container">
+
+                <div class="gauge">
+                    <h3>SPEED</h3>
+                    <p id="speedDisplay">00</p>
+                    <span>MPH</span>
+                </div>
+
+                <div class="gauge">
+                    <h3>RPM</h3>
+                    <p id="rpmDisplay">0.0</p>
+                    <span>x1000</span>
+                </div>
+
+                <div class="gauge">
+                    <h3>FUEL</h3>
+                    <p id="fuelDisplay">75%</p>
+                    <span>LEVEL</span>
+                </div>
+
+            </div>
+
+           
+            <div class="driving-modes">
+                <h3>SELECT DRIVING MODE</h3>
+
+                <div class="mode-buttons">
+                    <button onclick="changeMode('Tour')">TOUR</button>
+                    <button onclick="changeMode('Sport')">SPORT</button>
+                    <button onclick="changeMode('Snow/Ice')">SNOW / ICE</button>
+                </div>
+
+                <p>ACTIVE MODE: <span id="modeDisplay">TOUR</span></p>
+            </div>
+
+            
+            <div class="dashboard-controls">
+                <button onclick="startDrive()">START DRIVE</button>
+                <button onclick="stopDrive()">STOP DRIVE</button>
+            </div>
+
+        </div>
+
+    </section>
+
+   
+    <footer>
+        <p>© 2026 Camaro RS Digital Experience. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
