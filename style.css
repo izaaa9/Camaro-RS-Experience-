@@ -765,3 +765,17 @@ header .navbar {
     padding: 50px 40px;
     max-width: 650px;
 }
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    z-index: 1000;
+    background-color: #000;
+}
+
+body {
+    padding-bottom: 80px;
+}
